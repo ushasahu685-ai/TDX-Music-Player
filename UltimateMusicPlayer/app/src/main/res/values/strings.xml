@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Ultimate Music Player</string>
+    <string name="playback_notification_channel_name">Music Playback</string>
+    <string name="playback_notification_channel_desc">Active Hi-Fi Audio Playback Controls</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hifi_black">#0A0A0C</color>
+    <color name="hifi_surface">#141418</color>
+    <color name="hifi_amber">#F59E0B</color>
+    <color name="hifi_cyan">#06B6D4</color>
+    <color name="hifi_text">#F3F4F6</color>
+    <color name="hifi_text_secondary">#9CA3AF</color>
+</resources>

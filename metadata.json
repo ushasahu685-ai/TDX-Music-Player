@@ -1,0 +1,6 @@
+{
+  "name": "Ultimate Music Player",
+  "description": "Professional Android Hi-Fi Music Player and Advanced Real-Time Audio DSP Engine with C++20, Oboe, 20-band EQ, 7.1 Surround Upmixer, HRTF Spatializer, and Studio Visualizers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
